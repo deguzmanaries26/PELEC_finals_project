@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+body {
+    background: linear-gradient(to right, #000075, teal, rgb(7, 200, 113));
+}
+.navbar {
+    background: white;
+    font-family:calibri;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+.navdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.tarplogo {
+    width: 60px;
+    height:60px;
+    border-radius: 50%;
+    margin-top: 5px;
+    margin-right: 10px;
+    margin-left: 50px;
+}
+.git {
+    background: #548a58;
+    color: white;
+    font-family: calibri;
+    font-size: 15px;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+li {
+    display: inline-block;
+    margin: 0 10px;
+}
+ul li a {
+    color: #cecece;
+    font-size: 20px;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+ul li a:hover:not(.ho) {
+  background-color: #04AA6D;
+}
+ul li a.active {
+    color: black;
+    border-bottom: 2px solid black;
+}
+header {
+    text-align: left;
+    margin-top: 100px;
+    margin-bottom: 20px;
+}
+.container1 {
+    font-family: sans-serif;
+    text-align: left;
+    font-size: 40px;
+    margin-left: 100px;
+    margin-right: 0px;
+    padding: 0%;
+    color: white;
+}
+.mid {
+    color: #e79d13
+}
+.sub {
+    font-family: calibri;
+    font-weight: 50;
+    font-size: 20px;
+    color: white;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 45%;
+}
+.bakit {
+    color: black;
+    background: #4fe159;
+    font-family: calibri;
+    font-size: 15px;
+    padding: 8px 30px;
+    border-radius: 10px;
+    margin-left: 120px;
+    margin-top: 20px;
+}
+.req {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: black;
+    font-family: calibri;
+    font-size: 15px;
+    padding: 8px 30px;
+    border-radius: 10px;
+    margin-left: 50px;
+}
+.printer {
+    width: 60%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: -100px;
+    float: right;
+}
+.ours{
+    font-family: calibri;
+    font-weight: bold;
+    font-size: 60px;
+    color: black;
+    margin-top: 0px;
+    margin-left: 50px;
+    margin-right: 45%;
+    display: inline-block;
+    border-bottom: 2px solid black;
+}
+.tap {
+    font-family: calibri;
+    font-size: 20px;
+    color: black;
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-right: 45%;
+}
+.services {
+    background-image: url("Desayn2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+    padding: 50px;
+    color: white;
+}
+.serv-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+.serv-img {
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+} 
+.serv-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+ .serv-card {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #66c7a3;
+    border-radius: 12px;
+    overflow: hidden;
+ }
+ .serv-info {
+    background-color: #0755ed;
+    color: white;
+    padding: 10px;
+    flex-grow: 1;
+ }
+.container2{
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    align-items: center;
+}
+.container2 h1{
+    color: #e79d13;
+    font-family: sans-serif;
+    font-size: 70px;
+    margin-top: 60px;
+    text-align: left;
+    margin-left: 100px;
+}
+.left-text {
+    width: 50%;   
+}
+.left-text p {
+    display: flex;
+    width: 60%;
+    max-width: 500px;
+    text-align: left;
+    overflow-wrap: break-word;
+    font-size: 25px;
+    margin-left: 100px;
+    margin-top:8px;
+    text-align: justify;
+    color: white;
+    font-family: sans-serif;
+}
+.timeline {
+    position: relative;
+    margin-left: auto;
+    margin-top: 120px;
+    width: 250px;
+    padding-left: 25px;
+    flex: 1;
+}
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    height: 100%;
+    width: 2px;
+    background-color: #0755ed;
+}
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+}
+.dot {
+    position: absolute;
+    left: -25px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    background-color: #e79d13;
+    border-radius: 50%;
+}
+.timeline-text p {
+    font-size: 25px;
+    padding: 5px;
+}
+.info-container {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+}
+.info-card {
+    align-items: right;
+    flex-direction: column;
+    border: 2px solid rgb(25, 87, 87);
+    background: rgb(2, 60, 60);
+    width: 70%;
+    height: 500px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-left: 100px;
+
+}
+.info-item h3 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+    color: rgb(11, 177, 132);
+    padding: 15px;
+    margin-left: 20px;
+}
+.info-item p {
+    font-size: 18px;
+    margin-left: 35px;
+    margin-top: -10px;
+}
